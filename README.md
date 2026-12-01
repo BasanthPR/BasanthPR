@@ -28,56 +28,36 @@ Find case studies, research write-ups, and technical notes in my [portfolio](htt
 | **Knowledge graph traffic forecasting** | Combined road, incident, and traffic relationships with graph embeddings and regression models for Bay Area traffic. | [Research write-up](https://basanthyajman.com/publication/knowledge-graph-traffic) |
 | **FireSage property data** | Enriched Home Ignition Zone workbooks with construction-year candidates and reviewable Excel output. | [Code](https://github.com/BasanthPR/hiz-property-year-built-enrichment) |
 
-## More engineering work
-
-| Project | What it covers | Evidence |
-| --- | --- | --- |
-| **Cognivi** | Multimodal stroke screening prototype built at TreeHacks 2026. I designed the service architecture, video ingestion, and the evidence-grounded inference flow. | [Case study](https://basanthyajman.com/case-study/cognivi) · [Devpost](https://devpost.com/software/cognivi-quick-accurate-stroke-detection-under-10) |
-| **F1 Prediction Engine** | Three pre-race forecasts show how the model changed from Melbourne’s first ensemble to Shanghai’s Sprint inputs and Suzuka’s practice-stint and strategy models. The repos compare each saved forecast with the official result. | [Case study](https://basanthyajman.com/case-study/f1-predictor) · [Australia](https://github.com/BasanthPR/2026-australian-gp-prediction) · [China](https://github.com/BasanthPR/2026-chinese-gp-prediction) · [Japan](https://github.com/BasanthPR/2026-japanese-gp-prediction) |
-| **Ride-hailing simulation** | React and Express coursework covering authenticated ride requests, MongoDB persistence, route visualization, and rule-based fare simulation. | [Code and local checks](https://github.com/BasanthPR/ride-hailing-simulation) |
-| **Retail conversion forecasting** | Daily conversion time series with a chronological holdout, plus a SQL sales analytics exercise and Tableau storyboard. The historical random forest run and local rerun both round to 0.52 percentage points RMSE. | [Code and results](https://github.com/BasanthPR/retail-conversion-forecasting-sql) |
-| **Chennai property valuation** | Rebuilt the evaluation to remove target leakage and compare a median baseline, ridge regression, and a random forest on 1,405 later sales. | [Code and results](https://github.com/BasanthPR/chennai-property-price-modeling) |
-
-## Root-cause notes
-
-These notes cover model calibration, race forecasting, and a video ingestion failure.
-
-| Note | Before | After |
-|---|---|---|
-| [A wildfire model that was confident and wrong](https://basanthyajman.com/blog/rca-firesense-overconfident-probabilities) | Expected Calibration Error 0.19 | **0.026**, mean IoU unchanged |
-| [Why my F1 model gave Hamilton 2.5%](https://basanthyajman.com/blog/rca-f1-hamilton-underrated) | Australia: 2.5% win probability from P7, finished P4 | China: 21.2% win probability from P3, finished P3 |
-| [Video ingestion before inference](https://basanthyajman.com/blog/cognivi-video-ingestion-system-design) | Intermittent WebM decode failures | Uploads normalized before inference |
-
-<br>
-
-For applied AI and ML engineering, the tutoring and wildfire work show retrieval, model adaptation, inference, and evaluation. For data science and analytics engineering, the public health, retail conversion, and Chennai property projects show how I frame a target, prepare data, choose an evaluation method, and read the results. My backend work covers data ingestion, service boundaries, and failure handling.
-
 ## Project index
 
-The public repositories below are listed in a fixed order so project links stay in the same place as repositories change.
+### Capstone and research repositories
+
+1. [Professor in a Box](https://github.com/BasanthPR/DATA-298-Team-2-Personalized-Education-Agent)
+2. [FireSense wildfire segmentation](https://github.com/BasanthPR/firesense-wildfire-segmentation)
+3. [Pandemic hospitalization risk analysis](https://github.com/BasanthPR/pandemic-hospitalization-risk-pipeline)
+4. [HIZ property built-year retrieval](https://github.com/BasanthPR/hiz-property-year-built-enrichment)
+
+### Other master’s coursework and team projects
+
+5. [Distributed systems course project](https://github.com/BasanthPR/DATA236_Project_Group8)
+6. [Ride-hailing simulation](https://github.com/BasanthPR/ride-hailing-simulation)
+7. [RideSwift interface](https://github.com/BasanthPR/ride-swift-ui)
+8. [Food delivery course project](https://github.com/BasanthPR/UberEats)
+9. [Breast cancer risk analysis pipeline (fork)](https://github.com/BasanthPR/Big-Data-Pipeline-for-Multi-Source-Breast-Cancer-Risk-Analysis)
+10. [Seasonal patterns in aging and mental health (fork)](https://github.com/BasanthPR/Seasonal-Variation-in-Aging-Associated-Health-Measures-Alzheimers-and-Mental-Health-Patterns)
+11. [Auto insurance churn analysis (fork)](https://github.com/BasanthPR/Data-Driven-Strategies-for-Reducing-Customer-Churn-in-Auto-Insurance)
 
 <details>
-<summary>Browse all 32 repositories</summary>
+<summary>Browse the other 21 repositories</summary>
 
-1. [GitHub profile and portfolio](https://github.com/BasanthPR/BasanthPR)
-2. [Pandemic hospitalization risk analysis](https://github.com/BasanthPR/pandemic-hospitalization-risk-pipeline)
-3. [FireSense wildfire segmentation](https://github.com/BasanthPR/firesense-wildfire-segmentation)
-4. [Professor in a Box](https://github.com/BasanthPR/DATA-298-Team-2-Personalized-Education-Agent)
-5. [Data engineering take-home](https://github.com/BasanthPR/BasanthPR_TakeHomeProject)
-6. [2026 Japanese Grand Prix prediction](https://github.com/BasanthPR/2026-japanese-gp-prediction)
-7. [2026 Chinese Grand Prix prediction](https://github.com/BasanthPR/2026-chinese-gp-prediction)
-8. [2026 Australian Grand Prix prediction](https://github.com/BasanthPR/2026-australian-gp-prediction)
-9. [OpenCareer](https://github.com/BasanthPR/OpenCareer)
-10. [HIZ property built-year retrieval](https://github.com/BasanthPR/hiz-property-year-built-enrichment)
-11. [Distributed systems course project](https://github.com/BasanthPR/DATA236_Project_Group8)
-12. [Ride-hailing simulation](https://github.com/BasanthPR/ride-hailing-simulation)
-13. [RideSwift interface](https://github.com/BasanthPR/ride-swift-ui)
-14. [Iris model serving and MLOps](https://github.com/BasanthPR/MLOps_Iris_Pipeline)
-15. [Food delivery course project](https://github.com/BasanthPR/UberEats)
-16. [Breast cancer risk analysis pipeline (fork)](https://github.com/BasanthPR/Big-Data-Pipeline-for-Multi-Source-Breast-Cancer-Risk-Analysis)
-17. [AWS VPC flow logs parser](https://github.com/BasanthPR/AWS-VPC-Flow-Logs-Parser)
-18. [Seasonal patterns in aging and mental health (fork)](https://github.com/BasanthPR/Seasonal-Variation-in-Aging-Associated-Health-Measures-Alzheimers-and-Mental-Health-Patterns)
-19. [Auto insurance churn analysis (fork)](https://github.com/BasanthPR/Data-Driven-Strategies-for-Reducing-Customer-Churn-in-Auto-Insurance)
+12. [GitHub profile and portfolio](https://github.com/BasanthPR/BasanthPR)
+13. [Data engineering take-home](https://github.com/BasanthPR/BasanthPR_TakeHomeProject)
+14. [2026 Japanese Grand Prix prediction](https://github.com/BasanthPR/2026-japanese-gp-prediction)
+15. [2026 Chinese Grand Prix prediction](https://github.com/BasanthPR/2026-chinese-gp-prediction)
+16. [2026 Australian Grand Prix prediction](https://github.com/BasanthPR/2026-australian-gp-prediction)
+17. [OpenCareer](https://github.com/BasanthPR/OpenCareer)
+18. [Iris model serving and MLOps](https://github.com/BasanthPR/MLOps_Iris_Pipeline)
+19. [AWS VPC flow logs parser](https://github.com/BasanthPR/AWS-VPC-Flow-Logs-Parser)
 20. [Airflow, Snowflake, and dbt (fork)](https://github.com/BasanthPR/Airflow-Snowflake-DBT)
 21. [Residential Property Valuation | Chennai-house-price-prediction](https://github.com/BasanthPR/chennai-property-price-modeling)
 22. [Retail Conversion Forecasting and SQL Analytics](https://github.com/BasanthPR/retail-conversion-forecasting-sql)
@@ -107,6 +87,30 @@ Selected research and graduate project write-ups.
 | Knowledge Graph-Enhanced Traffic Optimization | SJSU · DATA 266, 2025 | [Write-up](https://basanthyajman.com/publication/knowledge-graph-traffic) |
 
 <br>
+
+## More engineering work
+
+| Project | What it covers | Evidence |
+| --- | --- | --- |
+| **Cognivi** | Multimodal stroke screening prototype built at TreeHacks 2026. I designed the service architecture, video ingestion, and the evidence-grounded inference flow. | [Case study](https://basanthyajman.com/case-study/cognivi) · [Devpost](https://devpost.com/software/cognivi-quick-accurate-stroke-detection-under-10) |
+| **F1 Prediction Engine** | Three pre-race forecasts show how the model changed from Melbourne’s first ensemble to Shanghai’s Sprint inputs and Suzuka’s practice-stint and strategy models. The repos compare each saved forecast with the official result. | [Case study](https://basanthyajman.com/case-study/f1-predictor) · [Australia](https://github.com/BasanthPR/2026-australian-gp-prediction) · [China](https://github.com/BasanthPR/2026-chinese-gp-prediction) · [Japan](https://github.com/BasanthPR/2026-japanese-gp-prediction) |
+| **Ride-hailing simulation** | React and Express coursework covering authenticated ride requests, MongoDB persistence, route visualization, and rule-based fare simulation. | [Code and local checks](https://github.com/BasanthPR/ride-hailing-simulation) |
+| **Retail conversion forecasting** | Daily conversion time series with a chronological holdout, plus a SQL sales analytics exercise and Tableau storyboard. The historical random forest run and local rerun both round to 0.52 percentage points RMSE. | [Code and results](https://github.com/BasanthPR/retail-conversion-forecasting-sql) |
+| **Chennai property valuation** | Rebuilt the evaluation to remove target leakage and compare a median baseline, ridge regression, and a random forest on 1,405 later sales. | [Code and results](https://github.com/BasanthPR/chennai-property-price-modeling) |
+
+## Root-cause notes
+
+These notes cover model calibration, race forecasting, and a video ingestion failure.
+
+| Note | Before | After |
+|---|---|---|
+| [A wildfire model that was confident and wrong](https://basanthyajman.com/blog/rca-firesense-overconfident-probabilities) | Expected Calibration Error 0.19 | **0.026**, mean IoU unchanged |
+| [Why my F1 model gave Hamilton 2.5%](https://basanthyajman.com/blog/rca-f1-hamilton-underrated) | Australia: 2.5% win probability from P7, finished P4 | China: 21.2% win probability from P3, finished P3 |
+| [Video ingestion before inference](https://basanthyajman.com/blog/cognivi-video-ingestion-system-design) | Intermittent WebM decode failures | Uploads normalized before inference |
+
+<br>
+
+For applied AI and ML engineering, the tutoring and wildfire work show retrieval, model adaptation, inference, and evaluation. For data science and analytics engineering, the public health, retail conversion, and Chennai property projects show how I frame a target, prepare data, choose an evaluation method, and read the results. My backend work covers data ingestion, service boundaries, and failure handling.
 
 ## Experience
 
