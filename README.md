@@ -34,8 +34,8 @@ These notes cover model calibration, race forecasting, and a video ingestion fai
 | | What it is | Evidence |
 |---|---|---|
 | **Cognivi** | Multimodal stroke screening prototype built at TreeHacks 2026. I designed the service architecture, video ingestion, and the evidence-grounded inference flow. | [Case study](https://basanthyajman.com/case-study/cognivi) · [Devpost](https://devpost.com/software/cognivi-quick-accurate-stroke-detection-under-10) |
-| **Professor in a Box** | Graduate capstone. CS tutoring with adapted language models, document retrieval, streaming responses, and provider fallback. | [Write-up](https://basanthyajman.com/publication/personalized-education-agent) · [Code](https://github.com/BasanthPR/DATA-298-Team-2-Personalized-Education-Agent) |
-| **FireSense** | Wildfire segmentation from multispectral satellite imagery: channel attention, uncertain boundaries, and calibrated probabilities. | [Write-up](https://basanthyajman.com/publication/firesense-fire-detection) · [Code](https://github.com/BasanthPR/FireSense-Multispectral-Fire-Detection-with-Channel-Attention-and-Probabilistic-Calibration) |
+| **Professor in a Box** | CS tutoring capstone with document retrieval, LoRA-adapted models, and streaming inference. The repo explains how we measured grounding and where fine-tuning changed benchmark scores. | [Write-up](https://basanthyajman.com/publication/personalized-education-agent) · [Code](https://github.com/BasanthPR/DATA-298-Team-2-Personalized-Education-Agent) |
+| **FireSense** | Landsat-8 active-fire segmentation with ResNet34 U-Net, spectral attention, soft labels, and temperature scaling. The repo links segmentation and calibration results to their original experiments. | [Write-up](https://basanthyajman.com/publication/firesense-fire-detection) · [Code](https://github.com/BasanthPR/firesense-wildfire-segmentation) |
 | **F1 Prediction Engine** | A triple-model ensemble (XGBoost, Monte Carlo, Bayesian inference) forecasting the 2026 season. Each race is its own repo, and The China repository describes the modeling changes made after the Australia forecast. | [Case study](https://basanthyajman.com/case-study/f1-predictor) · [Australia](https://github.com/BasanthPR/2026-australian-gp-prediction) · [China](https://github.com/BasanthPR/2026-chinese-gp-prediction) · [Japan](https://github.com/BasanthPR/2026-japanese-gp-prediction) |
 | **Retail conversion forecasting** | Daily conversion time series with a chronological holdout, plus a SQL sales analytics exercise and Tableau storyboard. The historical random forest run and local rerun both round to 0.52 percentage points RMSE. | [Code and results](https://github.com/BasanthPR/retail-conversion-forecasting-sql) |
 | **Chennai property valuation** | Rebuilt the evaluation to remove target leakage and compare a median baseline, ridge regression, and a random forest on 1,405 later sales. | [Code and results](https://github.com/BasanthPR/chennai-property-price-modeling) |
@@ -53,7 +53,7 @@ The public repositories below are listed in a fixed order so project links stay 
 
 1. [GitHub profile and portfolio](https://github.com/BasanthPR/BasanthPR)
 2. [Pandemic hospitalization risk analysis](https://github.com/BasanthPR/PandemicRiskAnalysis)
-3. [FireSense wildfire segmentation](https://github.com/BasanthPR/FireSense-Multispectral-Fire-Detection-with-Channel-Attention-and-Probabilistic-Calibration)
+3. [FireSense wildfire segmentation](https://github.com/BasanthPR/firesense-wildfire-segmentation)
 4. [Professor in a Box](https://github.com/BasanthPR/DATA-298-Team-2-Personalized-Education-Agent)
 5. [Data engineering take-home](https://github.com/BasanthPR/BasanthPR_TakeHomeProject)
 6. [2026 Japanese Grand Prix prediction](https://github.com/BasanthPR/2026-japanese-gp-prediction)
@@ -93,7 +93,7 @@ Selected research and graduate project write-ups.
 | Paper | Venue | Status |
 |---|---|---|
 | A Big Data Pipeline Approach for Predicting Real-Time Pandemic Hospitalization Risk | *Algorithms* (MDPI), 2025 | Peer-reviewed · [10.3390/a18120730](https://doi.org/10.3390/a18120730) |
-| Professor in a Box: Personalized CS Tutoring via Fine-Tuned Models | SJSU · DATA 298B capstone, 2026 | In progress · [Write-up](https://basanthyajman.com/publication/personalized-education-agent) |
+| Professor in a Box: Personalized CS Tutoring via Fine-Tuned Models | SJSU · DATA 298B capstone, 2026 | [Final report](https://github.com/BasanthPR/DATA-298-Team-2-Personalized-Education-Agent/blob/main/docs/Final_Report.pdf) · [Write-up](https://basanthyajman.com/publication/personalized-education-agent) |
 | FireSense: Multispectral Fire Detection with Channel Attention | SJSU · DATA 255, 2025 | [Write-up](https://basanthyajman.com/publication/firesense-fire-detection) |
 | A Multimodal Generative AI Framework for Cancer Pathology Classification | SJSU · Applied Data Science, 2025 | [Write-up](https://basanthyajman.com/publication/multimodal-cancer-pathology) |
 | Knowledge Graph-Enhanced Traffic Optimization | SJSU · DATA 266, 2025 | [Write-up](https://basanthyajman.com/publication/knowledge-graph-traffic) |
