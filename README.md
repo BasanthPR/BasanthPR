@@ -37,6 +37,7 @@ These notes cover model calibration, race forecasting, and a video ingestion fai
 | **Professor in a Box** | CS tutoring capstone with document retrieval, LoRA-adapted models, and streaming inference. The repo explains how we measured grounding and where fine-tuning changed benchmark scores. | [Write-up](https://basanthyajman.com/publication/personalized-education-agent) · [Code](https://github.com/BasanthPR/DATA-298-Team-2-Personalized-Education-Agent) |
 | **FireSense** | Landsat-8 active-fire segmentation with ResNet34 U-Net, spectral attention, soft labels, and temperature scaling. The repo links segmentation and calibration results to their original experiments. | [Write-up](https://basanthyajman.com/publication/firesense-fire-detection) · [Code](https://github.com/BasanthPR/firesense-wildfire-segmentation) |
 | **F1 Prediction Engine** | A triple-model ensemble (XGBoost, Monte Carlo, Bayesian inference) forecasting the 2026 season. Each race is its own repo, and The China repository describes the modeling changes made after the Australia forecast. | [Case study](https://basanthyajman.com/case-study/f1-predictor) · [Australia](https://github.com/BasanthPR/2026-australian-gp-prediction) · [China](https://github.com/BasanthPR/2026-chinese-gp-prediction) · [Japan](https://github.com/BasanthPR/2026-japanese-gp-prediction) |
+| **Pandemic hospitalization risk** | Peer-reviewed study of XGBoost on CDC records and a separate chest X-ray workflow. The repo documents the tabular code, stored metrics, and research prototype. | [Paper](https://doi.org/10.3390/a18120730) · [Code](https://github.com/BasanthPR/pandemic-hospitalization-risk-pipeline) |
 | **Retail conversion forecasting** | Daily conversion time series with a chronological holdout, plus a SQL sales analytics exercise and Tableau storyboard. The historical random forest run and local rerun both round to 0.52 percentage points RMSE. | [Code and results](https://github.com/BasanthPR/retail-conversion-forecasting-sql) |
 | **Chennai property valuation** | Rebuilt the evaluation to remove target leakage and compare a median baseline, ridge regression, and a random forest on 1,405 later sales. | [Code and results](https://github.com/BasanthPR/chennai-property-price-modeling) |
 
@@ -52,7 +53,7 @@ The public repositories below are listed in a fixed order so project links stay 
 <summary>Browse all 32 repositories</summary>
 
 1. [GitHub profile and portfolio](https://github.com/BasanthPR/BasanthPR)
-2. [Pandemic hospitalization risk analysis](https://github.com/BasanthPR/PandemicRiskAnalysis)
+2. [Pandemic hospitalization risk analysis](https://github.com/BasanthPR/pandemic-hospitalization-risk-pipeline)
 3. [FireSense wildfire segmentation](https://github.com/BasanthPR/firesense-wildfire-segmentation)
 4. [Professor in a Box](https://github.com/BasanthPR/DATA-298-Team-2-Personalized-Education-Agent)
 5. [Data engineering take-home](https://github.com/BasanthPR/BasanthPR_TakeHomeProject)
@@ -60,7 +61,7 @@ The public repositories below are listed in a fixed order so project links stay 
 7. [2026 Chinese Grand Prix prediction](https://github.com/BasanthPR/2026-chinese-gp-prediction)
 8. [2026 Australian Grand Prix prediction](https://github.com/BasanthPR/2026-australian-gp-prediction)
 9. [OpenCareer](https://github.com/BasanthPR/OpenCareer)
-10. [HIZ property built-year retrieval](https://github.com/BasanthPR/HIZ-Built-Year-Fetcher)
+10. [HIZ property built-year retrieval](https://github.com/BasanthPR/hiz-property-year-built-enrichment)
 11. [Distributed systems course project](https://github.com/BasanthPR/DATA236_Project_Group8)
 12. [Ride-hailing simulation](https://github.com/BasanthPR/Uber_simulation)
 13. [RideSwift interface](https://github.com/BasanthPR/ride-swift-ui)
