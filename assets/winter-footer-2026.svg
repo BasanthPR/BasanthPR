@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="124" viewBox="0 0 1280 124" role="img" aria-label="Step into the live winter studio at basanthyajman.com - Merry Christmas, Happy Holidays, Here is to a bright 2027">
+  <defs>
+    <style>
+      .snow-a { animation: fSnowA 10s linear infinite; }
+      .snow-b { animation: fSnowB 7.5s linear infinite; }
+      .snow-c { animation: fSnowC 6s linear infinite; }
+      .star-pulse { animation: fStar 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes fSnowA { 0% { transform: translate(0px,0px); } 100% { transform: translate(12px,145px); } }
+      @keyframes fSnowB { 0% { transform: translate(0px,0px); } 100% { transform: translate(-14px,145px); } }
+      @keyframes fSnowC { 0% { transform: translate(0px,0px); } 100% { transform: translate(16px,145px); } }
+      @keyframes fStar { 0%, 100% { opacity: 0.6; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.1); } }
+      @media (prefers-reduced-motion: reduce) { .snow-a, .snow-b, .snow-c, .star-pulse { animation: none; } }
+    </style>
+    <linearGradient id="fBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#110D0A"/>
+      <stop offset="1" stop-color="#080706"/>
+    </linearGradient>
+    <linearGradient id="fSnow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF4FF" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#C8DCF2" stop-opacity="0.4"/>
+    </linearGradient>
+    <clipPath id="fClip"><rect width="1280" height="124"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1280" height="124" fill="url(#fBg)"/>
+
+    <!-- 8-point brass atelier star -->
+    <g class="star-pulse" transform="translate(640, 32)">
+      <polygon points="0,-13 3,-3 13,0 3,3 0,13 -3,3 -13,0 -3,-3" fill="#D4A843" stroke="#FFF3C4" stroke-width="0.6"/>
+    </g>
+
+    <text x="640" y="68" text-anchor="middle" font-family="Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif" font-size="21" font-style="italic" fill="#F2EDE8">Step into the live winter studio at <tspan fill="#D4A843">basanthyajman.com</tspan></text>
+    <text x="640" y="94" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="3.2" fill="#E8DDC7" fill-opacity="0.78">MERRY CHRISTMAS  ·  HAPPY HOLIDAYS  ·  HERE&#39;S TO A BRIGHT 2027</text>
+
+    <path d="M 0,118 Q 160,110 320,116 T 640,114 T 960,117 T 1280,113 L 1280,124 L 0,124 Z" fill="url(#fSnow)"/>
+
+    <circle class="snow-a" cx="128.5" cy="-12" r="1.1" fill="#DCEBFF" fill-opacity="0.42" style="animation-duration:15.1s;animation-delay:-0.98s"/>
+    <circle class="snow-b" cx="484.2" cy="-12" r="2.6" fill="#DCEBFF" fill-opacity="0.68" style="animation-duration:11.1s;animation-delay:-10.42s"/>
+    <circle class="snow-c" cx="620.9" cy="-12" r="2.6" fill="#FFFFFF" fill-opacity="0.88" style="animation-duration:8.0s;animation-delay:-0.20s"/>
+    <circle class="snow-a" cx="461.0" cy="-12" r="1.1" fill="#DCEBFF" fill-opacity="0.42" style="animation-duration:12.7s;animation-delay:-0.63s"/>
+    <circle class="snow-b" cx="569.6" cy="-12" r="2.5" fill="#DCEBFF" fill-opacity="0.68" style="animation-duration:11.3s;animation-delay:-9.17s"/>
+    <circle class="snow-c" cx="1179.3" cy="-12" r="3.1" fill="#FFFFFF" fill-opacity="0.88" style="animation-duration:8.3s;animation-delay:-3.64s"/>
+    <circle class="snow-a" cx="1037.4" cy="-12" r="1.8" fill="#DCEBFF" fill-opacity="0.42" style="animation-duration:12.9s;animation-delay:-12.81s"/>
+    <circle class="snow-b" cx="188.2" cy="-12" r="2.3" fill="#DCEBFF" fill-opacity="0.68" style="animation-duration:9.6s;animation-delay:-5.21s"/>
+    <circle class="snow-c" cx="677.4" cy="-12" r="2.9" fill="#FFFFFF" fill-opacity="0.88" style="animation-duration:8.1s;animation-delay:-2.10s"/>
+    <circle class="snow-a" cx="939.1" cy="-12" r="1.7" fill="#DCEBFF" fill-opacity="0.42" style="animation-duration:14.8s;animation-delay:-13.39s"/>
+    <circle class="snow-b" cx="994.0" cy="-12" r="2.7" fill="#DCEBFF" fill-opacity="0.68" style="animation-duration:10.3s;animation-delay:-9.75s"/>
+    <circle class="snow-c" cx="956.4" cy="-12" r="3.5" fill="#FFFFFF" fill-opacity="0.88" style="animation-duration:7.9s;animation-delay:-6.17s"/>
+    <circle class="snow-a" cx="1179.2" cy="-12" r="1.2" fill="#DCEBFF" fill-opacity="0.42" style="animation-duration:12.4s;animation-delay:-1.22s"/>
+    <circle class="snow-b" cx="194.3" cy="-12" r="2.7" fill="#DCEBFF" fill-opacity="0.68" style="animation-duration:10.9s;animation-delay:-10.56s"/>
+    <circle class="snow-c" cx="80.3" cy="-12" r="3.0" fill="#FFFFFF" fill-opacity="0.88" style="animation-duration:7.1s;animation-delay:-2.90s"/>
+    <circle class="snow-a" cx="627.3" cy="-12" r="1.1" fill="#DCEBFF" fill-opacity="0.42" style="animation-duration:14.7s;animation-delay:-0.44s"/>
+    <circle class="snow-b" cx="342.8" cy="-12" r="2.5" fill="#DCEBFF" fill-opacity="0.68" style="animation-duration:9.3s;animation-delay:-7.48s"/>
+    <circle class="snow-c" cx="1185.6" cy="-12" r="3.5" fill="#FFFFFF" fill-opacity="0.88" style="animation-duration:8.9s;animation-delay:-6.98s"/>
+    <circle class="snow-a" cx="109.5" cy="-12" r="1.2" fill="#DCEBFF" fill-opacity="0.42" style="animation-duration:14.8s;animation-delay:-2.56s"/>
+    <circle class="snow-b" cx="218.6" cy="-12" r="2.1" fill="#DCEBFF" fill-opacity="0.68" style="animation-duration:9.4s;animation-delay:-3.48s"/>
+    <circle class="snow-c" cx="636.9" cy="-12" r="2.7" fill="#FFFFFF" fill-opacity="0.88" style="animation-duration:7.7s;animation-delay:-0.50s"/>
+    <circle class="snow-a" cx="1135.4" cy="-12" r="1.6" fill="#DCEBFF" fill-opacity="0.42" style="animation-duration:13.9s;animation-delay:-10.11s"/>
+    <circle class="snow-b" cx="443.1" cy="-12" r="1.9" fill="#DCEBFF" fill-opacity="0.68" style="animation-duration:9.5s;animation-delay:-1.56s"/>
+    <circle class="snow-c" cx="731.2" cy="-12" r="3.3" fill="#FFFFFF" fill-opacity="0.88" style="animation-duration:6.8s;animation-delay:-4.50s"/>
+    <rect x="0.5" y="0.5" width="1279" height="123" fill="none" stroke="#D4A843" stroke-opacity="0.32" stroke-width="1"/>
+  </g>
+</svg>
